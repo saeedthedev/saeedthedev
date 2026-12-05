@@ -1,28 +1,28 @@
 # Hi, I'm Saeed 👋
 
-### Python Developer | Aspiring Applied AI Engineer
+### Software Developer | Tech Product Builder
 
-I'm passionate about Artificial Intelligence and building intelligent applications that solve real-world problems.
+I'm passionate about technology, building digital products, and exploring how software and AI can solve real-world problems.
 
-Currently, I'm focusing on strengthening my foundations in Python, Machine Learning, Deep Learning, and modern AI technologies.
+Currently, I'm focused on building practical software products, improving my software engineering skills, and learning through hands-on projects.
 
-### 🚀 What I'm Learning
-- Python & Software Engineering
-- Machine Learning & Deep Learning
-- Large Language Models (LLMs)
-- AI Agents & RAG Systems
-- Mathematics and Statistics for AI
+### 🚀 What I'm Working On
+- Python & Django Development
+- Software Engineering & System Design
+- Building Real-World Digital Products
+- AI-Assisted Software Development
+- Exploring Applied AI and Intelligent Applications
 
 ### 🛠️ Technologies
 - **Languages:** Python, JavaScript
 - **Backend:** Django, FastAPI
-- **AI & Data:** NumPy, Pandas, Scikit-learn, PyTorch
 - **Tools:** Git, GitHub, VS Code
+- **Exploring:** AI Agents, LLMs, RAG Systems
 
 ### 🎯 My Direction
 
-My goal is to become an Applied AI Engineer with a strong understanding of both the theoretical foundations and practical applications of AI.
+My goal is to become a strong technology product builder with deep software engineering skills and the ability to leverage AI to create useful, intelligent products.
 
-I enjoy learning deeply, experimenting with new technologies, and building projects that turn ideas into reality.
+I believe in learning by building, experimenting, and turning ideas into real-world solutions.
 
-*Learning by building. Growing through curiosity.*
+*Building with purpose. Learning by doing. Growing through curiosity.*
